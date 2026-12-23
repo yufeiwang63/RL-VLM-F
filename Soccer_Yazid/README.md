@@ -24,7 +24,7 @@ Le VLM **choisit**, le CNN **note**, le robot **apprend**.
 | `RL_VLM_F_soccer.ipynb` | Le code et les résultats des 4 étapes |
 | `rapport_RL_VLM_F_soccer.pdf` | Le rapport complet, 8 pages |
 
-Le fichier `RL_VLM_F_tiroir.ipynb`, à la racine, est un premier essai plus simple sur la tâche Open Drawer.
+Le fichier `RL_VLM_F_tiroir.ipynb` est un premier essai plus simple sur la tâche Open Drawer.
 
 ## Les résultats
 
